@@ -37,6 +37,27 @@ New drawables: `glass_backdrop`, `glass_card_overlay`, `glass_drawer`,
 The terminal background itself stays the configured colour scheme background
 (`#0B0F14` by default via the terminal properties), so colour themes still work.
 
+## Package
+
+The application id is `com.termux.ios`, so it installs alongside the official
+Termux app instead of replacing it. Everything the app derives from its own
+package name moves with it:
+
+| Location | Value |
+| --- | --- |
+| `app/build.gradle` | `applicationId`, `manifestPlaceholders.TERMUX_PACKAGE_NAME` |
+| `TermuxConstants.java` | `TERMUX_PACKAGE_NAME` (all paths are derived from it) |
+| `res/values/strings.xml` (app and `termux-shared`) | `TERMUX_PACKAGE_NAME`, `TERMUX_PREFIX_DIR_PATH` |
+| `res/xml/shortcuts.xml` | `android:targetPackage` |
+
+**Caveat:** the official bootstrap binaries have `/data/data/com.termux/files/usr`
+compiled into them. With the new id the app extracts its bootstrap into
+`/data/data/com.termux.ios/files/usr`, so the shell will not start until a
+bootstrap built for that prefix is used. Rebuilding it needs
+[termux-packages](https://github.com/termux/termux-packages/wiki/Building-packages)
+with `TERMUX_PACKAGE_NAME=com.termux.ios`. The Java package name stays
+`com.termux` so no source imports change.
+
 ## Build
 
 Requires JDK 17+ and the Android SDK with platform 36 and NDK 29.0.14206865.
