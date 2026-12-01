@@ -1,3 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Glass system: one graphite ramp, one green accent, quiet hairlines. -->
+    <color name="glass_canvas_top">#0B0F14</color>
+    <color name="glass_canvas_bottom">#151B23</color>
+    <color name="glass_terminal">#0B0F14</color>
+    <color name="glass_drawer_fill">#D9141A22</color>
+    <color name="glass_toolbar_fill">#CC141A22</color>
+    <color name="glass_surface">#14FFFFFF</color>
+    <color name="glass_surface_strong">#24FFFFFF</color>
+    <color name="glass_border">#2EFFFFFF</color>
+    <color name="glass_accent">#3DDC8C</color>
+    <color name="glass_accent_soft">#553DDC8C</color>
+    <color name="glass_key_active">#2A3DDC8C</color>
+    <color name="glass_text_primary">#EAF0F2</color>
+    <color name="glass_text_secondary">#A7B3BC</color>
+    <color name="glass_text_muted">#8C99A4</color>
 </resources>
