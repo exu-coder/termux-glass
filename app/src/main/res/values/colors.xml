@@ -15,4 +15,7 @@
     <color name="glass_text_primary">#EAF0F2</color>
     <color name="glass_text_secondary">#A7B3BC</color>
     <color name="glass_text_muted">#8C99A4</color>
+
+    <!-- Launcher icon plate behind the glass artwork. -->
+    <color name="ic_launcher_background">#0B0F14</color>
 </resources>

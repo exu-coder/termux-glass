@@ -58,6 +58,19 @@ bootstrap built for that prefix is used. Rebuilding it needs
 with `TERMUX_PACKAGE_NAME=com.termux.ios`. The Java package name stays
 `com.termux` so no source imports change.
 
+## Launcher icon
+
+The launcher artwork is the purple glass plate with the penguin and the `>_`
+prompt. It ships as:
+
+- `mipmap-*/ic_launcher.png` — legacy square icon, 48–192px
+- `mipmap-*/ic_launcher_round.png` — the same art inside a circular mask
+- `drawable-*/ic_launcher_foreground.png` — adaptive foreground, 108–432px
+- `mipmap-anydpi-v26/ic_launcher*.xml` — adaptive icon with a `#0B0F14` plate
+  and the existing `>_` vector as the monochrome layer
+
+Source art: `termux.png` in the repository root.
+
 ## Build
 
 Requires JDK 17+ and the Android SDK with platform 36 and NDK 29.0.14206865.
